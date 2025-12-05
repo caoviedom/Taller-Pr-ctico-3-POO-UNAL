@@ -3,6 +3,7 @@
 ## Información del proyecto
 
 **Asignatura:** Programación Avanzada  
+**Grupo:** Carlos Alberto Oviedo Machado, Luiyi David Brito Palmezano e Ismael David Perze Cudris
 **Profesor:** M.Sc. Mauro Baquero-Suárez  
 **Programa:** Ingeniería Mecatrónica  
 **Universidad:** Universidad Nacional de Colombia – Sede de La Paz  
